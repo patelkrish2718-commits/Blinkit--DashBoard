@@ -4,9 +4,6 @@
 ## 📌 Project Overview
 An interactive Power BI dashboard designed to analyze Blinkit's sales performance, outlet distribution, product categories, and customer ratings.
 
-## 📊 Dashboard Preview
-
-![Blinkit Dashboard](Screenshot%202026-11-21%20130712.png)
 
 ## 🛠️ Tools & Technologies
 - Power BI
